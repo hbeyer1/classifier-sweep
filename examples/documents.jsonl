@@ -1,0 +1,12 @@
+{"id": "d001", "text": "User pasted a Python traceback showing a KeyError in a dictionary lookup inside a loop, and asked why it happens on the third iteration. They shared roughly forty lines of the surrounding function and asked for a fix that does not change the function signature."}
+{"id": "d002", "text": "User asked for a clear explanation of how database indexes speed up queries, specifically why a B-tree index helps range queries but a hash index does not. No code was requested."}
+{"id": "d003", "text": "User supplied a three-paragraph cover letter and asked to make it sound less formal and about a third shorter, while keeping the specific achievements intact."}
+{"id": "d004", "text": "User asked for a short fantasy scene in which two rival cartographers argue over a map of a city that does not exist yet, then asked for the scene rewritten from the other character's point of view."}
+{"id": "d005", "text": "User asked for a six-week study plan to prepare for an undergraduate statistics exam, listing the topics they find hardest and how many hours per week they have available."}
+{"id": "d006", "text": "User pasted a paragraph in German and asked for an English translation, then asked which of two possible renderings of one idiom sounded more natural to a British reader."}
+{"id": "d007", "text": "User asked for a Python function that parses a log file and returns the five slowest requests, specifying the log format and that only the standard library should be used."}
+{"id": "d008", "text": "User asked what year the Bretton Woods agreement was signed and which countries attended, then asked a follow-up about when the system ended."}
+{"id": "d009", "text": "User asked for an email to a supplier explaining that a shipment is two weeks late, requesting a revised delivery date, and keeping the tone firm but not hostile."}
+{"id": "d010", "text": "User pasted a long research abstract about protein folding and asked for a two-sentence summary that a non-specialist could follow."}
+{"id": "d011", "text": "User shared a JavaScript function that returns undefined instead of the expected array and asked what is wrong with the promise handling."}
+{"id": "d012", "text": "User asked for an explanation of the difference between correlation and causation using an example from economics, and then asked for a second example from medicine."}

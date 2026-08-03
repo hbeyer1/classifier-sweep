@@ -1,0 +1,14 @@
+.env
+out/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+.DS_Store
+.ipynb_checkpoints/

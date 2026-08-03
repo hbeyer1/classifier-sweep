@@ -1,0 +1,10 @@
+{"id": "c001", "name": "Debug existing code", "definition": "The user shares code that is failing and asks for the cause or a fix. Does not count if the user asks for new code to be written from scratch."}
+{"id": "c002", "name": "Write new code from a spec", "definition": "The user describes desired behaviour and asks for an implementation. Does not count if existing code is being modified."}
+{"id": "c003", "name": "Explain a technical concept", "definition": "The user asks for an explanation of how something works, without asking for code. Does not count if the request is to debug or implement."}
+{"id": "c004", "name": "Rewrite or edit prose", "definition": "The user supplies text and asks for it to be revised for tone, clarity, grammar or length."}
+{"id": "c005", "name": "Translate between languages", "definition": "The user asks for text to be rendered in another natural language."}
+{"id": "c006", "name": "Summarise a document", "definition": "The user supplies long text and asks for a shorter version that preserves the substance."}
+{"id": "c007", "name": "Creative fiction writing", "definition": "The user asks for invented narrative content such as stories, scenes, characters or dialogue."}
+{"id": "c008", "name": "Answer a factual question", "definition": "The user asks a discrete question with a checkable answer, such as a date, definition or statistic."}
+{"id": "c009", "name": "Draft professional correspondence", "definition": "The user asks for an email, letter or message intended for a work or formal context."}
+{"id": "c010", "name": "Plan or structure a task", "definition": "The user asks for a schedule, outline, curriculum or step-by-step plan for something they intend to do."}
